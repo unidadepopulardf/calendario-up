@@ -1,0 +1,478 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Cores da Unidade Popular (UP) - Base: Vermelho, Preto e Branco */
+    --primary-red: #C41E3A;        /* Vermelho forte, mantido do original, mas também presente na UP */
+    --up-red: #C41E3A;             /* Vermelho principal da UP */
+    --up-black: #000000;           /* Preto para contraste e fundo (Antifascista) */
+    --up-white: #FFFFFF;           /* Branco para texto e elementos claros */
+    
+    /* Cores Antifascistas - Preto e Vermelho */
+    --antifa-red: #C41E3A;         /* Vermelho (Bandeira Antifascista) */
+    --antifa-black: #000000;       /* Preto (Bandeira Antifascista) */
+    
+    /* Cores de Destaque e Fundo */
+    --dark-text: var(--up-black);  /* Texto escuro */
+    --light-bg: #F0F0F0;           /* Fundo claro (cinza suave) */
+    --accent-color: #FFD700;       /* Ouro/Amarelo para destaque (opcional, mas mantido para bordas/detalhes se necessário) */
+
+    /* Cores da Unidade Popular (UP) - Base: Vermelho, Preto e Branco */
+    --primary-red: #C41E3A;        /* Vermelho principal da UP */
+    --dark-red: #000000;           /* Preto para contraste e fundo (Antifascista) */
+    --accent-red: #E74C3C;         /* Vermelho de destaque (mantido para compatibilidade, mas pode ser ajustado) */
+    --gold: #FFD700;               /* Ouro para elementos de destaque (mantido para compatibilidade) */
+    --light-bg: #F0F0F0;           /* Fundo claro (cinza suave) */
+    --dark-text: #000000;          /* Texto escuro */
+    --border-color: #C41E3A;       /* Vermelho para bordas */
+}
+
+body {
+    font-family: 'Oswald', sans-serif; /* Fonte principal para corpo e botões */
+    background: var(--light-bg);
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+/* ============================================
+   HEADER - Identidade Sindical Soviética
+   ============================================ */
+header {
+    background: var(--antifa-black); /* Fundo preto, conforme solicitado */
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-bottom: 4px solid var(--dark-red); /* Borda preta */
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: none; /* Remover padrão de fundo */
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    background: transparent; /* Fundo transparente */
+    border: 0.5; /* Sem borda */
+    border-radius: 1000px; /* Sem borda arredondada */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0; /* Sem padding extra */
+    box-shadow: none; /* Sem sombra */
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05) rotate(360deg); /* Animação de rotação */
+    box-shadow: 0 0 20px var(--primary-red); /* Destaque vermelho no hover */
+}
+
+.logo img {
+    border-radius: 1000px;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: none; /* Remover filtro de sombra */
+}
+
+.header-text {
+    position: relative;
+}
+
+.header-text h1 {
+    font-family: 'Anton', sans-serif; /* Fonte de alto impacto para o título */
+    font-size: 3em;
+    font-weight: 900;
+    margin-bottom: 8px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.header-text p {
+    font-size: 1.3em;
+    opacity: 0.95;
+    letter-spacing: 1px;
+    font-style: italic;
+}
+
+/* ============================================
+   CALL TO ACTION (CTA)
+   ============================================ */
+.cta-section {
+    background: linear-gradient(135deg, var(--primary-red) 0%, var(--antifa-black) 100%);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 3px solid var(--primary-red);
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.cta-content {
+    max-width: 600px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.cta-content h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2em;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cta-content p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    opacity: 0.95;
+    font-family: 'Oswald', sans-serif;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-red);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border: 2px solid var(--primary-red);
+    box-shadow: 0 4px 12px rgba(196, 30, 58, 0.3);
+}
+
+.cta-button:hover {
+    background-color: transparent;
+    color: white;
+    border-color: white;
+    box-shadow: 0 6px 20px rgba(196, 30, 58, 0.5);
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   MAIN CONTENT
+   ============================================ */
+main {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.calendars-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    margin: 0;
+}
+
+.calendar-card {
+    border-radius: 0;
+    width: 100%;
+    margin: 0;
+    border-left: none;
+    border-right: none;
+}
+.calendar-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    transform: translateY(-2px);
+}
+
+.calendar-header {
+    background: var(--antifa-black); /* Fundo preto */
+    color: white;
+    padding: 20px;
+    font-size: 1.4em;
+    font-weight: 700;
+    border-bottom: 3px solid var(--primary-red); /* Borda vermelha */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+.calendar-header::before {
+    content: '✊'; /* Punho cerrado */
+    margin-right: 12px;
+    color: var(--primary-red); /* Cor vermelha */
+    font-size: 1.3em;
+}
+
+.calendar-header::after {
+    content: none; /* Remover símbolo extra */
+}
+
+/* ============================================
+   BUTTONS - Estados e Interatividade
+   ============================================ */
+.calendar-controls {
+    background: var(--light-bg); /* Fundo claro */
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px solid #CCC;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.calendar-controls button {
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+    border: 2px solid var(--primary-red); /* Borda vermelha */
+    padding: 12px 24px;
+    border-radius: 4px; /* Borda levemente arredondada */
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Oswald', sans-serif; /* Aplicar a nova fonte */
+}
+
+/* Estado padrão do botão com efeito hover */
+.calendar-controls button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--primary-red);
+    transition: left 0.3s ease;
+    z-index: -1;
+}
+
+.calendar-controls button:hover::before {
+    left: 0;
+}
+
+.calendar-controls button:hover {
+    color: white;
+    border-color: var(--primary-red);
+    box-shadow: 0 4px 12px rgba(196, 30, 58, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Estado ativo do botão */
+.calendar-controls button.active {
+    background-color: var(--primary-red);
+    color: white;
+    border-color: var(--primary-red);
+    box-shadow: 0 6px 16px rgba(196, 30, 58, 0.4);
+    transform: translateY(-3px);
+    font-weight: 800;
+}
+
+.calendar-controls button.active::before {
+    left: 0;
+}
+
+/* Estado pressionado */
+.calendar-controls button:active {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(196, 30, 58, 0.3), inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Estado focus para acessibilidade */
+.calendar-controls button:focus {
+    outline: 2px solid var(--primary-red); /* Foco vermelho */
+    outline-offset: 2px;
+}
+
+/* ============================================
+   CALENDAR CONTENT
+   ============================================ */
+.calendar-content {
+    padding: 0;
+}
+
+iframe {
+    width: 100%;
+    height: 600px;
+    border: 1px solid #DDD;
+    border-radius: 0;
+    background-color: white;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background-color: var(--antifa-black); /* Fundo preto */
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 0; /* Ajuste */
+    font-size: 0.95em;
+    border-top: 4px solid var(--primary-red); /* Borda vermelha */
+    position: relative;
+}
+
+footer::before {
+    content: none; /* Remover padrão de fundo */
+}
+
+footer p {
+    margin: 8px 0;
+    position: relative;
+    z-index: 1;
+    letter-spacing: 0.5px;
+}
+
+footer p:first-child::before {
+    content: none; /* Remover estrela */
+}
+
+footer p:first-child::after {
+    content: none; /* Remover estrela */
+}
+
+/* ============================================
+   RESPONSIVO
+   ============================================ */
+@media (max-width: 768px) {
+    .header-text h1 {
+        font-size: 2em;
+        letter-spacing: 1px;
+    }
+
+    .header-text p {
+        font-size: 1em;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    iframe {
+        height: 400px;
+    }
+
+    .calendar-controls {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .calendar-controls button {
+        width: 100%;
+    }
+
+    .calendar-header {
+        font-size: 1.1em;
+        padding: 15px;
+    }
+
+    main {
+        margin: 30px auto;
+    }
+
+    .cta-content h2 {
+        font-size: 1.5em;
+    }
+
+    .cta-content p {
+        font-size: 1em;
+    }
+
+    .cta-button {
+        padding: 12px 24px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-content {
+        gap: 15px;
+    }
+
+    .header-text h1 {
+        font-size: 1.5em;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    iframe {
+        height: 300px;
+    }
+
+    .calendar-controls button {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+}
+
+/* ============================================
+   ANIMAÇÕES E TRANSIÇÕES
+   ============================================ */
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+header {
+    animation: slideInDown 0.6s ease-out;
+}
+
+.calendar-card {
+    animation: slideInDown 0.6s ease-out 0.2s both;
+}
+
+/* Acessibilidade - Reduzir movimento para usuários sensíveis */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

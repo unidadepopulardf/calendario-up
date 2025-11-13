@@ -1,0 +1,138 @@
+/* Novas Cores para a Identidade Visual: Unidade Popular (UP) e Antifascista */
+:root {
+    /* Cores da Unidade Popular (UP) - Base: Vermelho, Preto e Branco */
+    --primary-red: #C41E3A;        /* Vermelho forte, mantido do original, mas também presente na UP */
+    --up-red: #C41E3A;             /* Vermelho principal da UP */
+    --up-black: #000000;           /* Preto para contraste e fundo (Antifascista) */
+    --up-white: #FFFFFF;           /* Branco para texto e elementos claros */
+    
+    /* Cores Antifascistas - Preto e Vermelho */
+    --antifa-red: #C41E3A;         /* Vermelho (Bandeira Antifascista) */
+    --antifa-black: #000000;       /* Preto (Bandeira Antifascista) */
+    
+    /* Cores de Destaque e Fundo */
+    --dark-text: var(--up-black);  /* Texto escuro */
+    --light-bg: #F0F0F0;           /* Fundo claro (cinza suave) */
+    --accent-color: #FFD700;       /* Ouro/Amarelo para destaque (opcional, mas mantido para bordas/detalhes se necessário) */
+}
+
+/* Alterações de estilo base */
+body {
+    font-family: 'Arial', sans-serif; /* Fonte mais moderna e legível */
+    background: var(--light-bg);
+    color: var(--dark-text);
+}
+
+/* ============================================
+   HEADER - Novo Estilo
+   ============================================ */
+header {
+    background: var(--up-red);
+    color: var(--up-white);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-bottom: 4px solid var(--up-black);
+}
+
+/* Remover padrão de fundo soviético */
+header::before {
+    content: none;
+}
+
+.logo {
+    /* Estilo mais simples, sem o círculo dourado complexo */
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+}
+
+.logo img {
+    /* A imagem da UP é preto e branco, então vamos garantir que ela se destaque no fundo vermelho */
+    filter: none;
+}
+
+.header-text h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================
+   MAIN CONTENT
+   ============================================ */
+.calendar-header {
+    background: var(--up-black);
+    color: var(--up-white);
+    border-bottom: 3px solid var(--up-red);
+}
+
+/* Alterar o símbolo soviético para um punho ou remover */
+.calendar-header::before {
+    content: '✊'; /* Punho cerrado */
+    margin-right: 12px;
+    color: var(--up-black);
+    font-size: 1.3em;
+}
+
+.calendar-header::after {
+    content: none;
+}
+
+/* ============================================
+   BUTTONS - Estados e Interatividade
+   ============================================ */
+.calendar-controls {
+    background: var(--up-white);
+    border-bottom: 1px solid #CCC;
+}
+
+.calendar-controls button {
+    background-color: var(--light-bg);
+    color: var(--up-black);
+    border: 2px solid var(--up-red);
+    border-radius: 4px;
+}
+
+/* Efeito hover */
+.calendar-controls button::before {
+    background: var(--up-red);
+}
+
+.calendar-controls button:hover {
+    color: var(--up-white);
+    border-color: var(--up-red);
+    box-shadow: 0 4px 12px rgba(196, 30, 58, 0.3);
+}
+
+/* Estado ativo do botão */
+.calendar-controls button.active {
+    background-color: var(--up-red);
+    color: var(--up-white);
+    border-color: var(--up-red);
+    box-shadow: 0 6px 16px rgba(196, 30, 58, 0.4);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background-color: var(--up-black);
+    color: var(--up-black);
+    border-top: 4px solid var(--up-red);
+    margin-top: 0; /* Ajuste para melhor visualização */
+}
+
+/* Remover padrão de fundo soviético */
+footer::before {
+    content: none;
+}
+
+/* Remover estrelas do footer */
+footer p:first-child::before,
+footer p:first-child::after {
+    content: none;
+}
+
+/* Estilo do corpo para remover o gradiente complexo */
+body {
+    background: var(--light-bg);
+}
